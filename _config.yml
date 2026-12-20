@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Steven J. Li"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : ""
+  location         : "Miami, FL, USA"
+  employer         : "University of Miami"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "jxl3879@miami.edu" 
 
   # Academic websites
   academia         : # URL
