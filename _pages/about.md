@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Biography of Jinghang Steven Li"
+title: ""
 author_profile: true
 redirect_from: 
   - /about/
