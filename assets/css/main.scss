@@ -80,3 +80,14 @@
 .archive p {
     text-align: justify;
 }
+
+.page__content p,
+.page__content li,
+.archive p,
+.archive li {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
