@@ -36,3 +36,34 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* My custom website settings */
+
+/* Remove bottom footer */
+.page__footer {
+    display: none !important;
+}
+
+/* Main text */
+.page__content p,
+.archive p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+/* Page headings */
+.page__title {
+    font-size: 26px;
+}
+
+/* Navigation menu */
+.masthead {
+    font-size: 18px;
+}
+
+/* Profile name */
+.author__name {
+    font-size: 20px;
+}
