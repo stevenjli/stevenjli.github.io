@@ -1,4 +1,9 @@
-## Editorial and Peer Review Service
+---
+layout: archive
+title: "Editorial and Peer Review"
+permalink: /editorial/
+author_profile: true
+---
 
 ### Guest Editor
 
