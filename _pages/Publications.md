@@ -1,3 +1,10 @@
+---
+layout: single
+title: "Publications"
+permalink: /Publications/
+author_profile: true
+---
+
 Wang T, Yan L, Huang X, Zhou L, Mao Y, Liu S, Fu X, Li J, Tao Z, Liu Z, Zhang Y, Song TT, Jin Y, Wang F. LOX-1 mediated lipid peroxidation leads to dysfunction of tumor infiltrating CD8⁺ T cells in ovarian cancer. Redox Biology 96, 104311 (2026). doi:10.1016/j.redox.2026.104311
 
 Lv H, Huan YW, Pholcharee T, Teo QW, Liu W, Gopal AB, Choi D, Ardagh MR, Tan TJC, Sun Y, Mehta A, Li J, Szlembarski M, Huang JJ, Ma EX, Wittenborn LE, Kasture P, Mok CKP, Wu NC. Structural basis for distinct protective mechanisms of IGHV3-23 antibodies targeting influenza hemagglutinin stem. Nature Communications 17, 7822 (2026). doi:10.1038/s41467-026-74658-w
