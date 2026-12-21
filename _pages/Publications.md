@@ -26,4 +26,4 @@ author_profile: true
 19. Wu, Y.-X., Peng, K., Li, J.-H. & Dong, Z.-B. An efficient copper-catalyzed C(sp²)–S formation starting from aryl iodides and tetramethylthiuram monosulfide (TMTM). Synthesis 52, 3001–3006 (2020).
 20. Chen, J.-Q., Li, J.-H. & Dong, Z.-B. A review on the latest progress of Chan–Lam coupling reaction. Adv. Synth. Catal. 362, 3311–3331 (2020).
 21. Gao, M.-Y.†, Li, J.-H.†, Zhang, S.-B., Chen, L.-J., Li, Y.-S. & Dong, Z.-B. A mild synthesis of 2-substituted benzothiazoles via nickel-catalyzed intramolecular oxidative C–H functionalization. J. Org. Chem. 85, 493–500 (2020).
-† These authors contributed equally.
+22. † These authors contributed equally.
