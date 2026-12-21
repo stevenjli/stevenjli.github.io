@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Reading"
-permalink: /reading/
+permalink: /Reading/
 author_profile: true
 ---
 
